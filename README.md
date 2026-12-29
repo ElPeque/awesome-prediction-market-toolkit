@@ -828,6 +828,14 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
 
+- **[GribStream](https://gribstream.com/)**: Weather API with current and archived forecasts. For a daily high market, compare hourly temperatures from successive model runs at the reporting station’s coordinates.
+  The forecasts are model estimates. Check the market rules for the observation source used at settlement.
+  - **Best for:** checking when a forecast first crossed a temperature threshold in a series of model runs.
+  - **Team:** not publicly listed on the product site.
+  - **Pricing:** free up to 1,200 credits per day, [Pro from $9.90/month](https://gribstream.com/#pricing).
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
